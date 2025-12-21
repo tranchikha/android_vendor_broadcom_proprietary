@@ -1,6 +1,6 @@
 # Kernel
 arm_64bit=1
-kernel=Image
+kernel=u-boot.bin
 
 # Ramdisk
 initramfs ramdisk.img followkernel
